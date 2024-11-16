@@ -22,5 +22,4 @@ When Flo notices it is being run for the first time, it will scan all accessible
 ## Power Details
 ![alt text](https://github.com/DigitalArtifex/Flo/blob/main/data/screenshots/add_printer2.png)
 
-## Remote Instances
-While the primary focus of Flo is controlling local instances of Klipper, it is also possible to add remote instances as well. 
+It is optionally possible to track the power usage of the instance by setting the maximum watts of each component in their respective fields
