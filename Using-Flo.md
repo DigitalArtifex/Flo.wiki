@@ -4,9 +4,7 @@ When Flo notices it is being run for the first time, it will scan all accessible
 
 # Adding a new printer
 
-## Local Instances
-
-### Instance Details
+## Instance Details
 ![alt text](https://github.com/DigitalArtifex/Flo/blob/main/data/screenshots/add_printer1.png)
 
 `Name` Name to use when referencing the instance in the application
@@ -21,7 +19,7 @@ When Flo notices it is being run for the first time, it will scan all accessible
 
 `Profile Color` Color to use when referencing the instance in graphs
 
-### Power Details
+## Power Details
 ![alt text](https://github.com/DigitalArtifex/Flo/blob/main/data/screenshots/add_printer2.png)
 
 ## Remote Instances
