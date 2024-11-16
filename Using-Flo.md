@@ -7,17 +7,12 @@ When Flo notices it is being run for the first time, it will scan all accessible
 ## Instance Details
 ![alt text](https://github.com/DigitalArtifex/Flo/blob/main/data/screenshots/add_printer1.png)
 
-`Name` Name to use when referencing the instance in the application
-
-`Host Address` Web address of the Klipper instance (http://localhost for local instances)
-
-`Port` Web port of the Klipper instance
-
-`Insance Location` Absolute directory of the Klipper Instance. For local instances this is required. Blank for remote connections.
-
-`API Key` API key for communicating with remote instances outside of the local network
-
-`Profile Color` Color to use when referencing the instance in graphs
+* `Name` Name to use when referencing the instance in the application
+* `Host Address` Web address of the Klipper instance (http://localhost for local instances)
+* `Port` Web port of the Klipper instance
+* `Insance Location` Absolute directory of the Klipper Instance. For local instances this is required. Blank for remote connections.
+* `API Key` API key for communicating with remote instances outside of the local network
+* `Profile Color` Color to use when referencing the instance in graphs
 
 ## Power Details
 ![alt text](https://github.com/DigitalArtifex/Flo/blob/main/data/screenshots/add_printer2.png)
