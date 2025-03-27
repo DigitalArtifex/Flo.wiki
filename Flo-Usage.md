@@ -1,3 +1,4 @@
+# Printer Overview
 ![](https://github.com/DigitalArtifex/Flo/blob/main/data/screenshots/flo_redesign.png)
 
 The `Printer Overview` provides a quick way to track the current temperatures and power consumption* of all configured heaters as well as the overall printer status.
