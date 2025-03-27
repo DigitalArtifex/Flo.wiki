@@ -21,3 +21,11 @@ The `Printer Overview` provides a quick way to track the current temperatures an
 *The power profile needs to be setup in order to accurately track consumption. This can be set by editing the printer details on the `Application Settings Page`
 
 **Average and Total power consumption is only tracked while the app is active and connected.
+
+# Toolhead Controls
+There are two widgets provided on the `Printer Page` that allows you to control the positioning of the toolhead. 
+
+| Toolhead Control Widget | Absolute Position Widget |
+|-------------------------|--------------------------|
+| ![](https://github.com/DigitalArtifex/Flo/blob/main/data/screenshots/wiki/toolhead/control.png) | ![](https://github.com/DigitalArtifex/Flo/blob/main/data/screenshots/wiki/toolhead/absolute.png) |
+| <p>The Toolhead Control Widget provides a CNC-like control for toolhead positioning. It will move the toolhead in the requested direction by the amount specified in the distance selector at the bottom of the widget. The distance selector has 1/5/10/100mm built in, but the amount can be edited as required.</p> | <p>The Absolute Position Widget provides precise control over the exact coordinates that are required.</p> |
