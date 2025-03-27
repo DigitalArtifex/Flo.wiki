@@ -3,20 +3,36 @@
 
 The `Printer Overview` provides a quick way to track the current temperatures and power consumption* of all configured heaters as well as the overall printer status.
 
-### Heaters List
-Shows a list of all heaters and their current on/off status
-
-### Power Graph
-Shows the current power draw of each heater over time
-
-### Current Power
-This is the current power draw of all heaters
-
-### Average Power
-This is the average power draw of all heaters (including off time) for the current month**
-
-### Total Power
-This is the total kWh draw of all heaters for the current month**
+<table>
+    <tr>
+        <td>
+            <img src=https://github.com/DigitalArtifex/Flo/blob/main/data/screenshots/wiki/overview/heaters.png height=256 />
+            <p>Heaters List</p>
+            <p>Shows a list of all heaters and their current on/off status</p>
+        </td>
+        <td>
+            <img src=https://github.com/DigitalArtifex/Flo/blob/main/data/screenshots/wiki/overview/power_graph.png height=256 />
+            <p>Power Graph</p>
+            <p>Shows the current power draw of each heater over time</p>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            <img src=https://github.com/DigitalArtifex/Flo/blob/main/data/screenshots/wiki/overview/power_breakdown.png height=64 />
+            <p>Current Power</p>
+            <p>The instantaneous power draw of all heaters</p>
+            <p>Average Power</p>
+            <p>This is the average power draw of all heaters (including off time) for the current month**</p>
+            <p>Total Power</p>
+            <p>This is the total kWh draw of all heaters for the current month**</p>
+        </td>
+        <td>
+            <img src=https://github.com/DigitalArtifex/Flo/blob/main/data/screenshots/wiki/overview/temperature_graph.png height=256 />
+            <p>Temperature Graph</p>
+            <p>Shows the current temperature of each heater over time</p>
+        </td>
+    </tr>
+</table>
 
 ### Temperature Graph
 Shows the current temperature of each heater over time
