@@ -35,9 +35,6 @@ The `Printer Overview` provides a quick way to track the current temperatures an
     </tr>
 </table>
 
-### Temperature Graph
-Shows the current temperature of each heater over time
-
 *The power profile needs to be setup in order to accurately track consumption. This can be set by editing the printer details on the `Application Settings Page`
 
 **Average and Total power consumption is only tracked while the app is active and connected.
