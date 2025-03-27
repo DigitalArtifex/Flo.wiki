@@ -2,15 +2,15 @@
 
 The `Printer Overview` provides a quick way to track the current temperatures and power consumption* of all configured heaters as well as the overall printer status.
 
-### Heaters List
+## Heaters List
 <img src=https://github.com/DigitalArtifex/Flo/blob/main/data/screenshots/wiki/overview/heaters.png />
 <p><i>Shows a list of all heaters and their current on/off status</i></p>
 
-### Power Graph
+## Power Graph
 <img src=https://github.com/DigitalArtifex/Flo/blob/main/data/screenshots/wiki/overview/power_graph.png />
 <p><i>Shows the current power draw of each heater over time</i></p>
 
-### Power Breakdown
+## Power Breakdown
 <img src=https://github.com/DigitalArtifex/Flo/blob/main/data/screenshots/wiki/overview/power_breakdown.png />
 <p><b>Current Power</b></p>
 <p><i>The instantaneous power draw of all heaters</i></p>
@@ -19,7 +19,7 @@ The `Printer Overview` provides a quick way to track the current temperatures an
 <p><b>Total Power</b></p>
 <p><i>This is the total kWh draw of all heaters for the current month**</i></p>
 
-### Temperature Graph
+## Temperature Graph
 <img src=https://github.com/DigitalArtifex/Flo/blob/main/data/screenshots/wiki/overview/temperature_graph.png />
 <p><i>Shows the current temperature of each heater over time</i></p>
 
