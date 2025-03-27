@@ -22,6 +22,12 @@ The `Printer Overview` provides a quick way to track the current temperatures an
 
 **Average and Total power consumption is only tracked while the app is active and connected.
 
+# Extruder Controls
+![](https://github.com/DigitalArtifex/Flo/blob/main/data/screenshots/extruder_control.png)
+
+# Bed Controls
+![](https://github.com/DigitalArtifex/Flo/blob/main/data/screenshots/bed_control.png)
+
 # Toolhead Controls
 There are two widgets provided on the `Printer Page` that allows you to control the positioning of the toolhead. 
 
