@@ -123,4 +123,10 @@ There are two widgets provided on the `Printer Page` that allows you to control 
 | Toolhead Control Widget | Absolute Position Widget |
 |-------------------------|--------------------------|
 | ![](https://github.com/DigitalArtifex/Flo/blob/main/data/screenshots/wiki/toolhead/control.png) | ![](https://github.com/DigitalArtifex/Flo/blob/main/data/screenshots/wiki/toolhead/absolute.png) |
-| The Toolhead Control Widget provides a CNC-like control for toolhead positioning. It will move the toolhead in the requested direction by the amount specified in the distance selector at the bottom of the widget. The distance selector has 1/5/10/100mm built in, but the amount can be edited as required. | The Absolute Position Widget provides precise control over the exact coordinates that are required. |
+| The Toolhead Control Widget provides a CNC-like control for toolhead positioning. It will move the toolhead in the requested direction by the amount specified in the distance selector at the bottom of the widget. The distance selector has `1/5/10/100 mm` selections built in, but the amount can be edited as required. | The Absolute Position Widget provides precise control over the exact coordinates that are required. |
+
+# File Browser
+
+# Klipper Terminal
+
+# Printer Settings
