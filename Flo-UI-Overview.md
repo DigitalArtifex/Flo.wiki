@@ -25,6 +25,8 @@ The `Printer Overview` provides a quick way to track the current temperatures an
 # Extruder Controls
 ![](https://github.com/DigitalArtifex/Flo/blob/main/data/screenshots/extruder_control.png)
 
+Flo will create an individual Extruder Toolbox Page for each configured extruder. 
+
 # Bed Controls
 ![](https://github.com/DigitalArtifex/Flo/blob/main/data/screenshots/bed_control.png)
 
