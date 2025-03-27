@@ -56,6 +56,9 @@ The `Printer Overview` provides a quick way to track the current temperatures an
 
 **Average and Total power consumption is only tracked while the app is active and connected.
 
+<details>
+<summary> Extruder </summary>
+
 # Extruder Controls
 ![](https://github.com/DigitalArtifex/Flo/blob/main/data/screenshots/extruder_control.png)
 
@@ -98,10 +101,7 @@ Flo will create an individual Extruder Toolbox Page for each configured extruder
 <details>
 <summary>Spoolman Data</summary>
 
-| Temperature Graph |
-|-------------------|
-|  |
-| <p>Shows the current temperature of the extruder over time</p> |
+<i>Spoolman support is not yet implemented in QKlipper</i>
 
 </details>
 <details>
@@ -116,7 +116,7 @@ Flo will create an individual Extruder Toolbox Page for each configured extruder
 
 ## PID Tuning
 ![](https://github.com/DigitalArtifex/Flo/blob/main/data/screenshots/extruder_pid.png)
-
+</details>
 # Bed Controls
 ![](https://github.com/DigitalArtifex/Flo/blob/main/data/screenshots/bed_control.png)
 
