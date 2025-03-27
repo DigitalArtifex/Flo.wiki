@@ -114,8 +114,17 @@ Flo will create an individual Extruder Toolbox Page for each configured extruder
 
 </details>
 
+## PID Tuning
+![](https://github.com/DigitalArtifex/Flo/blob/main/data/screenshots/extruder_pid.png)
+
 # Bed Controls
 ![](https://github.com/DigitalArtifex/Flo/blob/main/data/screenshots/bed_control.png)
+
+## Bed Mesh Viewer
+![](https://github.com/DigitalArtifex/Flo/blob/main/data/screenshots/bed_mesh_viewer.png)
+
+## PID Tuning
+![](https://github.com/DigitalArtifex/Flo/blob/main/data/screenshots/extruder_pid.png)
 
 # Toolhead Controls
 There are two widgets provided on the `Printer Page` that allows you to control the positioning of the toolhead. 
