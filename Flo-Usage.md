@@ -33,7 +33,7 @@ The `Printer Overview` provides a quick way to track the current temperatures an
 </details>
 
 <details>
-<summary>Power Breakdown</summary>
+<summary>Printer Status</summary>
 
 | Printer Status |
 |----------------|
