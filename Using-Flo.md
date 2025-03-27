@@ -5,7 +5,7 @@ When Flo notices it is being run for the first time, it will scan all accessible
 # Adding a new printer
 
 ## Instance Details
-![alt text](https://github.com/DigitalArtifex/Flo/blob/main/data/screenshots/add_printer1.png)
+![alt text](https://github.com/DigitalArtifex/Flo/blob/main/data/screenshots/new_printer.png)
 
 * `Name` Name to use when referencing the instance in the application
 * `Host Address` Web address of the Klipper instance (http://localhost for local instances)
@@ -15,6 +15,6 @@ When Flo notices it is being run for the first time, it will scan all accessible
 * `Profile Color` Color to use when referencing the instance in graphs
 
 ## Power Details
-![alt text](https://github.com/DigitalArtifex/Flo/blob/main/data/screenshots/add_printer2.png)
+![alt text](https://github.com/DigitalArtifex/Flo/blob/main/data/screenshots/new_printer_profile.png)
 
 It is optionally possible to track the power usage of the instance by setting the maximum watts of each component in their respective fields
