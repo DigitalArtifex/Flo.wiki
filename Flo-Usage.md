@@ -6,19 +6,19 @@ The `Printer Overview` provides a quick way to track the current temperatures an
 <table>
     <tr>
         <td>
-            <img src=https://github.com/DigitalArtifex/Flo/blob/main/data/screenshots/wiki/overview/heaters.png height=256 />
+            <img src=https://github.com/DigitalArtifex/Flo/blob/main/data/screenshots/wiki/overview/heaters.png />
             <p>Heaters List</p>
             <p>Shows a list of all heaters and their current on/off status</p>
         </td>
         <td>
-            <img src=https://github.com/DigitalArtifex/Flo/blob/main/data/screenshots/wiki/overview/power_graph.png height=256 />
+            <img src=https://github.com/DigitalArtifex/Flo/blob/main/data/screenshots/wiki/overview/power_graph.png />
             <p>Power Graph</p>
             <p>Shows the current power draw of each heater over time</p>
         </td>
     </tr>
     <tr>
         <td>
-            <img src=https://github.com/DigitalArtifex/Flo/blob/main/data/screenshots/wiki/overview/power_breakdown.png height=64 />
+            <img src=https://github.com/DigitalArtifex/Flo/blob/main/data/screenshots/wiki/overview/power_breakdown.png />
             <p>Current Power</p>
             <p>The instantaneous power draw of all heaters</p>
             <p>Average Power</p>
@@ -27,7 +27,7 @@ The `Printer Overview` provides a quick way to track the current temperatures an
             <p>This is the total kWh draw of all heaters for the current month**</p>
         </td>
         <td>
-            <img src=https://github.com/DigitalArtifex/Flo/blob/main/data/screenshots/wiki/overview/temperature_graph.png height=256 />
+            <img src=https://github.com/DigitalArtifex/Flo/blob/main/data/screenshots/wiki/overview/temperature_graph.png />
             <p>Temperature Graph</p>
             <p>Shows the current temperature of each heater over time</p>
         </td>
