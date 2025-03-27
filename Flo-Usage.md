@@ -61,6 +61,59 @@ The `Printer Overview` provides a quick way to track the current temperatures an
 
 Flo will create an individual Extruder Toolbox Page for each configured extruder. 
 
+<details>
+<summary>Temperature Graph</summary>
+
+| Temperature Graph |
+|-------------------|
+|  |
+| <p>Shows the current temperature of the extruder over time</p> |
+
+</details>
+
+<details>
+<summary>Extruder Settings</summary>
+
+| Temperature Graph |
+|-------------------|
+|  |
+| <p>Shows the current temperature of the extruder over time</p> |
+
+</details>
+
+<details>
+<summary>Extruder Tools</summary>
+
+</details>
+
+<details>
+<summary>Extruder Details</summary>
+
+| Temperature Graph |
+|-------------------|
+|  |
+| <p>Shows the current temperature of the extruder over time</p> |
+
+</details>
+<details>
+<summary>Spoolman Data</summary>
+
+| Temperature Graph |
+|-------------------|
+|  |
+| <p>Shows the current temperature of the extruder over time</p> |
+
+</details>
+<details>
+<summary>Extruder Gauges</summary>
+
+| Temperature Graph |
+|-------------------|
+|  |
+| <p>Shows the current temperature of the extruder over time</p> |
+
+</details>
+
 # Bed Controls
 ![](https://github.com/DigitalArtifex/Flo/blob/main/data/screenshots/bed_control.png)
 
@@ -70,4 +123,4 @@ There are two widgets provided on the `Printer Page` that allows you to control 
 | Toolhead Control Widget | Absolute Position Widget |
 |-------------------------|--------------------------|
 | ![](https://github.com/DigitalArtifex/Flo/blob/main/data/screenshots/wiki/toolhead/control.png) | ![](https://github.com/DigitalArtifex/Flo/blob/main/data/screenshots/wiki/toolhead/absolute.png) |
-| <p>The Toolhead Control Widget provides a CNC-like control for toolhead positioning. It will move the toolhead in the requested direction by the amount specified in the distance selector at the bottom of the widget. The distance selector has 1/5/10/100mm built in, but the amount can be edited as required.</p> | <p>The Absolute Position Widget provides precise control over the exact coordinates that are required.</p> |
+| The Toolhead Control Widget provides a CNC-like control for toolhead positioning. It will move the toolhead in the requested direction by the amount specified in the distance selector at the bottom of the widget. The distance selector has 1/5/10/100mm built in, but the amount can be edited as required. | The Absolute Position Widget provides precise control over the exact coordinates that are required. |
