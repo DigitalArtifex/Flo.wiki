@@ -251,7 +251,6 @@ PID (Proportional-Integral-Derivative) calibration for a heater is the processof
 | Displays the calculated mesh data in a 3D Graph.  |
 
 </details>
-<details>
 
 # Toolhead Controls
 There are two widgets provided on the `Printer Page` that allows you to control the positioning of the toolhead. 
