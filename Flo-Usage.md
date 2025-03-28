@@ -77,7 +77,7 @@ Flo will create an individual Extruder Toolbox Page for each configured extruder
 <details>
 <summary>Extruder Settings</summary>
 
-| Temperature Graph |
+| Settings |
 |:-------------------:|
 | ![](https://github.com/DigitalArtifex/Flo/blob/main/data/screenshots/wiki/extruder/settings.png) |
 | <p>Allows you to set the temperature, pressure advance and smooth time. This action does not call SAVE_CONFIG</p> |
@@ -133,11 +133,86 @@ PID (Proportional-Integral-Derivative) calibration for a heater is the processof
 # Bed Controls
 ![](https://github.com/DigitalArtifex/Flo/blob/main/data/screenshots/bed_control.png)
 
-## Bed Mesh Viewer
+## UI Elements
+<details>
+<summary>Temperature Graph</summary>
+
+| Temperature Graph |
+|-------------------|
+| ![](https://github.com/DigitalArtifex/Flo/blob/main/data/screenshots/wiki/extruder/temperature.png) |
+| <p>Shows the current temperature of the extruder over time</p> |
+
+</details>
+
+<details>
+<summary>Bed Settings</summary>
+
+| Settings |
+|:-------------------:|
+| ![](https://github.com/DigitalArtifex/Flo/blob/main/data/screenshots/wiki/bed/settings.png) |
+| <p>Allows you to set the temperature of the print bed |
+
+</details>
+
+<details>
+<summary>Bed Tools</summary>
+
+| Tool Selector     |
+|-------------------|
+| ![](https://github.com/DigitalArtifex/Flo/blob/main/data/screenshots/wiki/bed/tools.png) |
+| <p>Commonly used bed functions. Tools are covered individually in the Bed Tools Section</p> |
+
+</details>
+
+<details>
+<summary>Bed Health</summary>
+
+| Health |
+|:-------------------:|
+| ![](https://github.com/DigitalArtifex/Flo/blob/main/data/screenshots/wiki/bed/health.png) |
+| Shows the calculated health details of the bed mesh. Mesh health is calculated as $health=(1-\frac{variance}{0.3})*100$ where `variance` is the distance between the highest and lowest probe points. This means a mesh result with a variance of 0.3 or higher will have 0% bed health, and printing without bed leveling is not recommended until it is fixed |
+
+</details>
+<details>
+<summary>Adjustment Screws</summary>
+
+| Screws |
+|:-------------------:|
+| ![](https://github.com/DigitalArtifex/Flo/blob/main/data/screenshots/wiki/bed/screws.png) |
+| Displays the suggested adjustment amount and direction of the bed screws. `Calibrate Adjustment Screws` must be run for this data to populate |
+
+</details>
+<details>
+<summary>Extruder Gauges</summary>
+
+| Status Gauges |
+|:-------------------:|
+| ![](https://github.com/DigitalArtifex/Flo/blob/main/data/screenshots/wiki/bed/gauges.png) |
+| <p>Shows the current temperature, power state and health of the print bed</p> |
+
+</details>
+
+## Tools
+### PID Tuning
+PID (Proportional-Integral-Derivative) calibration for a heater is the processof tuning the three control parameters to achieve optimal temperature regulation. The proportional term (P) controls the heater output based on the current temperature error, providing immediate correction but potentially leading to steady-state error. The integral term (I) accumulates past errors to eliminate steady-state deviation, but excessive tuning can cause overshoot and instability. The derivative term (D) anticipates future errors by reacting to the rate of temperature change, helping to dampen oscillations but making the system sensitive to noise. Proper calibration balances these three terms to ensure fast response, minimal overshoot, and stable temperature control.
+
+<details>
+<summary>Screenshot</summary>
+
+![](https://github.com/DigitalArtifex/Flo/blob/main/data/screenshots/extruder_pid.png)
+
+</details>
+
+### Bed Mesh Viewer
+
+<details>
+<summary>Screenshot</summary>
+
 ![](https://github.com/DigitalArtifex/Flo/blob/main/data/screenshots/bed_mesh_viewer.png)
 
-## PID Tuning
-![](https://github.com/DigitalArtifex/Flo/blob/main/data/screenshots/extruder_pid.png)
+</details>
+
+#### UI Elements
 
 # Toolhead Controls
 There are two widgets provided on the `Printer Page` that allows you to control the positioning of the toolhead. 
