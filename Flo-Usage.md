@@ -256,19 +256,37 @@ The `Bed Mesh Viewer` contains the information related to the bed mesh including
 # Toolhead Controls
 There are two widgets provided on the `Printer Page` that allows you to control the positioning of the toolhead. 
 
+<details>
+<summary> Toolhead Control Widget </summary>
+
 | Toolhead Control Widget |
 |:-------------------------:|
 | ![](https://github.com/DigitalArtifex/Flo/blob/main/data/screenshots/wiki/toolhead/control.png) |
 | The Toolhead Control Widget provides a CNC-like control for toolhead positioning. It will move the toolhead in the requested direction by the amount specified in the distance selector at the bottom of the widget. The distance selector has `1/5/10/100 mm` selections built in, but the amount can be edited as required. |
+
+</details>
+
+<details>
+<summary>Absolute Position Widget</summary>
 
 | Absolute Position Widget |
 |:-------------------------:|
 | ![](https://github.com/DigitalArtifex/Flo/blob/main/data/screenshots/wiki/toolhead/absolute.png) |
 | The Absolute Position Widget provides precise control over the exact coordinates that are required. |
 
+</details>
+
 # File Browser
 ![](https://github.com/DigitalArtifex/Flo/blob/main/data/screenshots/file_browser.png)
+
+The file browser provides a way to manage the GCode files exposed by the Klipper instance. You can create and delete folders and upload, delete and edit GCode Files.
+
+<details>
+<summary>File Preview</summary>
+
 ![](https://github.com/DigitalArtifex/Flo/blob/main/data/screenshots/file_preview.png)
+
+</details>
 
 # Printer Tools
 ![](https://github.com/DigitalArtifex/Flo/blob/main/data/screenshots/printer_tools.png)
