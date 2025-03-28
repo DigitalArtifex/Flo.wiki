@@ -234,7 +234,6 @@ PID (Proportional-Integral-Derivative) calibration for a heater is the processof
 
 </details>
 <details>
-<details>
 <summary>Probed Data</summary>
 
 | Probed Data |
@@ -243,7 +242,6 @@ PID (Proportional-Integral-Derivative) calibration for a heater is the processof
 | Displays the actual probe data for each of the configured probed points |
 
 </details>
-<details>
 <details>
 <summary>Mesh Viewer</summary>
 
