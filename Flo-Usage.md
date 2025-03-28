@@ -296,5 +296,24 @@ The file browser provides a way to manage the GCode files exposed by the Klipper
 
 # Printer Settings
 ![](https://github.com/DigitalArtifex/Flo/blob/main/data/screenshots/printer_settings.png)
-![](https://github.com/DigitalArtifex/Flo/blob/main/data/screenshots/power_options.png)
-![](https://github.com/DigitalArtifex/Flo/blob/main/data/screenshots/file_editor.png)
+The printer settings page gives an overview of the current system metrics from CPU/MCU usage to file system and network usage. It also provides a means of updating the system, managing user access and managing the run state of system services.
+
+<details>
+<summary>Power Options</summary>
+
+| Absolute Position Widget |
+|:------------------------:|
+| ![](https://github.com/DigitalArtifex/Flo/blob/main/data/screenshots/power_options.png) |
+| Power Options allow you to perform either a `Machine Shutdown`, `Machine Reboot`, `Firmware Restart` and a `Klipper Restart` |
+
+</details>
+
+<details>
+<summary>File Editor</summary>
+
+| File Editor |
+|:------------------------:|
+| ![](https://github.com/DigitalArtifex/Flo/blob/main/data/screenshots/file_editor.png) |
+| The File Editor also allows you to edit and save printer configuration files |
+
+</details>
