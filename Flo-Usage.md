@@ -121,7 +121,14 @@ Flo will create an individual Extruder Toolbox Page for each configured extruder
 
 ## Tools
 ### PID Tuning
+PID (Proportional-Integral-Derivative) calibration for a heater is the processof tuning the three control parameters to achieve optimal temperature regulation. The proportional term (P) controls the heater output based on the current temperature error, providing immediate correction but potentially leading to steady-state error. The integral term (I) accumulates past errors to eliminate steady-state deviation, but excessive tuning can cause overshoot and instability. The derivative term (D) anticipates future errors by reacting to the rate of temperature change, helping to dampen oscillations but making the system sensitive to noise. Proper calibration balances these three terms to ensure fast response, minimal overshoot, and stable temperature control.
+
+<details>
+<summary>Screenshot</summary>
+
 ![](https://github.com/DigitalArtifex/Flo/blob/main/data/screenshots/extruder_pid.png)
+
+</details>
 
 # Bed Controls
 ![](https://github.com/DigitalArtifex/Flo/blob/main/data/screenshots/bed_control.png)
