@@ -267,9 +267,15 @@ There are two widgets provided on the `Printer Page` that allows you to control 
 | The Absolute Position Widget provides precise control over the exact coordinates that are required. |
 
 # File Browser
+![](https://github.com/DigitalArtifex/Flo/blob/main/data/screenshots/file_browser.png)
+![](https://github.com/DigitalArtifex/Flo/blob/main/data/screenshots/file_preview.png)
 
 # Printer Tools
+![](https://github.com/DigitalArtifex/Flo/blob/main/data/screenshots/printer_tools.png)
 
 # Klipper Terminal
+![](https://github.com/DigitalArtifex/Flo/blob/main/data/screenshots/klipper_terminal.png)
 
 # Printer Settings
+![](https://github.com/DigitalArtifex/Flo/blob/main/data/screenshots/printer_settings.png)
+![](https://github.com/DigitalArtifex/Flo/blob/main/data/screenshots/power_options.png)
