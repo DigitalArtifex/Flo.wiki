@@ -290,21 +290,27 @@ The file browser provides a way to manage the GCode files exposed by the Klipper
 
 # Printer Tools
 ![](https://github.com/DigitalArtifex/Flo/blob/main/data/screenshots/printer_tools.png)
+The `Printer Tools Dialog` provides a set of tools and wizards for common setup steps.
+
+* Generic Heater PID Tuning
+* Z-Offset Wizard
+* Input Shaper Wizard 
 
 # Klipper Terminal
 ![](https://github.com/DigitalArtifex/Flo/blob/main/data/screenshots/klipper_terminal.png)
+The `Printer Terminal Page` provides a way to issue GCode and Klipper commands where messages and responses are mostly grouped. It is also designed to recognize incorrect formatting and missing parameters of supported Klipper commands
 
 # Printer Settings
 ![](https://github.com/DigitalArtifex/Flo/blob/main/data/screenshots/printer_settings.png)
-The printer settings page gives an overview of the current system metrics from CPU/MCU usage to file system and network usage. It also provides a means of updating the system, managing user access and managing the run state of system services.
+The printer settings page gives an overview of the current system metrics from CPU/MCU usage to file system and network usage. It also provides a means of modifying configurations, updating system packages, managing user access and controlling the run state of system services.
 
 <details>
 <summary>Power Options</summary>
 
-| Absolute Position Widget |
+| Power Options |
 |:------------------------:|
 | ![](https://github.com/DigitalArtifex/Flo/blob/main/data/screenshots/power_options.png) |
-| Power Options allow you to perform either a `Machine Shutdown`, `Machine Reboot`, `Firmware Restart` and a `Klipper Restart` |
+| Power Options allow you to perform either a `Machine Shutdown`, `Machine Reboot`, `Firmware Restart` or a `Klipper Restart` |
 
 </details>
 
