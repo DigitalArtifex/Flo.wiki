@@ -183,7 +183,7 @@ PID (Proportional-Integral-Derivative) calibration for a heater is the processof
 
 </details>
 <details>
-<summary>Extruder Gauges</summary>
+<summary>Status Gauges</summary>
 
 | Status Gauges |
 |:-------------------:|
@@ -213,6 +213,47 @@ PID (Proportional-Integral-Derivative) calibration for a heater is the processof
 </details>
 
 #### UI Elements
+
+
+<details>
+<summary>Bed Health</summary>
+
+| Health |
+|:-------------------:|
+| ![](https://github.com/DigitalArtifex/Flo/blob/main/data/screenshots/wiki/bed/health.png) |
+| Shows the calculated health details of the bed mesh. Mesh health is calculated as $health=(1-\frac{variance}{0.3})*100$ where `variance` is the distance between the highest and lowest probe points. This means a mesh result with a variance of 0.3 or higher will have 0% bed health, and printing without bed leveling is not recommended until it is fixed |
+
+</details>
+<details>
+<summary>Adjustment Screws</summary>
+
+| Screws |
+|:-------------------:|
+| ![](https://github.com/DigitalArtifex/Flo/blob/main/data/screenshots/wiki/bed/screws.png) |
+| Displays the suggested adjustment amount and direction of the bed screws. `Calibrate Adjustment Screws` must be run for this data to populate |
+
+</details>
+<details>
+<details>
+<summary>Probed Data</summary>
+
+| Probed Data |
+|:-------------------:|
+| ![](https://github.com/DigitalArtifex/Flo/blob/main/data/screenshots/wiki/bed/probed.png) |
+| Displays the actual probe data for each of the configured probed points |
+
+</details>
+<details>
+<details>
+<summary>Mesh Viewer</summary>
+
+| Mesh Viewer |
+|:-------------------:|
+| ![](https://github.com/DigitalArtifex/Flo/blob/main/data/screenshots/wiki/bed/viewer.png) |
+| Displays the calculated mesh data in a 3D Graph.  |
+
+</details>
+<details>
 
 # Toolhead Controls
 There are two widgets provided on the `Printer Page` that allows you to control the positioning of the toolhead. 
