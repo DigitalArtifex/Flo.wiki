@@ -279,3 +279,4 @@ There are two widgets provided on the `Printer Page` that allows you to control 
 # Printer Settings
 ![](https://github.com/DigitalArtifex/Flo/blob/main/data/screenshots/printer_settings.png)
 ![](https://github.com/DigitalArtifex/Flo/blob/main/data/screenshots/power_options.png)
+![](https://github.com/DigitalArtifex/Flo/blob/main/data/screenshots/file_editor.png)
