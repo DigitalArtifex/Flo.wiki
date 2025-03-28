@@ -170,7 +170,7 @@ PID (Proportional-Integral-Derivative) calibration for a heater is the processof
 | Health |
 |:-------------------:|
 | ![](https://github.com/DigitalArtifex/Flo/blob/main/data/screenshots/wiki/bed/health.png) |
-| Shows the calculated health details of the bed mesh. Mesh health is calculated as $health=(1-\frac{variance}{0.3})*100$ where `variance` is the distance between the highest and lowest probe points. This means a mesh result with a variance of 0.3 or higher will have 0% bed health, and printing without bed leveling is not recommended until it is fixed |
+| Shows the calculated health details of the bed mesh. Mesh health is calculated as $health=(1-\frac{variance}{0.5})*100$ where `variance` is the distance between the highest and lowest probe points. This means a mesh result with a variance of 0.5 or higher will have 0% bed health, and printing without bed leveling is not recommended until it is fixed |
 
 </details>
 <details>
@@ -204,6 +204,7 @@ PID (Proportional-Integral-Derivative) calibration for a heater is the processof
 </details>
 
 ### Bed Mesh Viewer
+The `Bed Mesh Viewer` contains the information related to the bed mesh including adjustment screws, raw probe data, mesh health and an interactive mesh visualizer.
 
 <details>
 <summary>Screenshot</summary>
